@@ -14,11 +14,11 @@ students = {
 
 Tasks:
 
-1. Add the name "Usman" to the names list and 78 to the marks list. (1 point)
+1. Add the name "Usman" to the names list and 78 to the marks list. 
 
-2. Convert the dictionary into a Pandas DataFrame. (1 point)
+2. Convert the dictionary into a Pandas DataFrame. 
 
-3. Display students who scored 70 or more. (2 marks)
+3. Display students who scored 70 or more.
 
-4. Print the total number of students using len(). (1 point)
+4. Print the total number of students using len().
 </details>
