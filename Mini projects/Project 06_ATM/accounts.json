@@ -12,8 +12,10 @@
     "1002": {
         "name": "Ahmed Raza",
         "pin": "5678",
-        "balance": 5000.0,
-        "transactions": [],
+        "balance": 15000.0,
+        "transactions": [
+            "2026-12-07 23:36:14 - Deposit: Rs. 10,000.00"
+        ],
         "daily_withdrawn": 0.0,
         "last_withdrawal_date": "2026-12-07"
     }
