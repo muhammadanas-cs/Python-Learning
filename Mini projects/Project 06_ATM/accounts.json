@@ -2,12 +2,13 @@
     "1001": {
         "name": "Ali Khan",
         "pin": "2005",
-        "balance": 6000.0,
+        "balance": 3500.0,
         "transactions": [
-            "2026-12-07 23:27:03 - Deposit: Rs. 5,000.00"
+            "2026-12-07 23:27:03 - Deposit: Rs. 5,000.00",
+            "2026-12-08 23:09:41 - Withdrawal: Rs. 2,500.00"
         ],
-        "daily_withdrawn": 0.0,
-        "last_withdrawal_date": "2026-12-07"
+        "daily_withdrawn": 2500.0,
+        "last_withdrawal_date": "2026-12-08"
     },
     "1002": {
         "name": "Ahmed Raza",
